@@ -1,0 +1,46 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Family Memory Vault - Project exclusions
+
+# Development backups
+week3-backup-*/
+week4-backup-*/
+*-backup-*/
+backups/
+
+# Generated files
+.kotlin/
+**/build/
+*.apk
+*.aab
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Local configuration
+.env
+.env.*
+local.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+/.idea/deploymentTargetSelector.xml

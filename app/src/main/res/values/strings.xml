@@ -1,0 +1,31 @@
+<resources>
+    <string name="home_heading">Your memories</string>
+    <string name="search_hint">Search memories...</string>
+    <string name="sample_title_1">Grandma’s Sunday Dinner</string>
+    <string name="sample_meta_1">June 15, 2025 • Grandma</string>
+    <string name="sample_title_2">Our Beach Vacation</string>
+    <string name="sample_meta_2">August 8, 2025 • Family</string>
+    <string name="sample_title_3">First Day of School</string>
+    <string name="sample_meta_3">September 3, 2025 • Maya</string>
+    <string name="add_memory">+ Add Memory</string>
+    <string name="logo_description">Family Memory Vault icon</string>
+    <string name="app_name">Family Memory Vault</string>
+    <string name="editor_heading">Add a memory</string>
+    <string name="label_title">Title</string>
+    <string name="hint_title">Enter memory title</string>
+    <string name="label_date">Date</string>
+    <string name="hint_date">MM / DD / YYYY</string>
+    <string name="label_member">Family member</string>
+    <string name="hint_member">Name or relationship</string>
+    <string name="label_story">Story</string>
+    <string name="hint_story">Write your memory here...</string>
+    <string name="save_memory">Save Memory</string>
+    <string name="detail_heading">Memory details</string>
+    <string name="sample_date">June 15, 2025</string>
+    <string name="sample_member">Family member: Grandma</string>
+
+    <string name="sample_story">Every Sunday, Grandma brought everyone together for dinner. We shared stories, laughed, and made lasting memories.</string>
+    <string name="edit_memory">Edit Memory</string>
+    <string name="delete_memory">Delete Memory</string>
+
+</resources>
